@@ -38,9 +38,9 @@ Enter your website URL at missoula.business and get an instant AI-powered SEO, G
 
 ## Case Study: Automated SMS Platform
 
-An automotive training company was struggling with student engagement between assessments. We built an AI-powered SMS platform that analyzed each student's scores, identified weak areas, and sent personalized daily training links — fully automated.
+An automotive training company was struggling with student engagement between assessments. We built a system that identified each student's weakest subject, selected relevant training material and sent them a personalized study link every morning. The entire process ran automatically.
 
-Results: 2x engagement, 98% delivery rate, 10 hours saved weekly, concept to launch in 2 weeks.
+Over three months, 74% of students who received personalized texts had at least one session on the learning platform, compared with 34% of students in the control group. The SMS delivery rate was 98%. The system went from concept to launch in two weeks.
 
 > "Scott has a rare ability to bridge the gap between an idea and the final product. His contributions were instrumental to the success of our program." — Lowell Greene, TechFix / ATG
 

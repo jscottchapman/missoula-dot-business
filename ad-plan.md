@@ -64,7 +64,7 @@ Generate leads (SEO audit submissions + phone calls) from Missoula-area business
 
 **Ad Set C — Testimonial**
 - Creative: `testimonial-lowell.png`
-- Caption: "2x engagement. 10 hours saved weekly. Built in 2 weeks. That's what happened when we automated engagement for an automotive training company. Your business is next. Free audit at missoula.business"
+- Caption: "We built a system that sends automotive students a study link each morning. Over three months, 74% of students who received personalized texts had at least one session on the learning platform, compared with 34% of students in the control group. Free audit at missoula.business"
 - CTA button: Learn More → missoula.business
 
 ### Campaign 3: "Industry-Specific" (Targeted)

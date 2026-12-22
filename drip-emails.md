@@ -33,13 +33,13 @@ If you're curious what AI could automate in your specific business, reply to thi
 
 ## Email 2 — Day 7
 
-**Subject:** What would you do with an extra day every week?
+**Subject:** What would you do with more time each week?
 
 Hi {{first_name}},
 
 Here's a question I ask every business owner I talk to:
 
-**If you had 10 extra hours this week — what would you do with them?**
+**If you could hand off one repetitive task this week, what would you do with the time?**
 
 Most say: spend time with family, take on more clients, finally work ON the business instead of IN it.
 
@@ -49,7 +49,9 @@ The businesses I work with in Missoula are reclaiming that time right now by aut
 - **Marketing:** AI drafts social posts, emails, and ad copy in their brand voice. They review and approve in 30 minutes.
 - **Admin:** Invoices, scheduling, data entry — handled automatically.
 
-One client saved 10 hours a week and doubled their engagement. Another went from 5 hours of marketing to 30 minutes.
+For an automotive training company, I automated the work of matching students to study material and texting each of them a link every morning. Over three months, 74% of students who received personalized texts had at least one session on the learning platform, compared with 34% of students in the control group.
+
+Another client went from 5 hours of marketing to 30 minutes.
 
 Your SEO audit identified what needs to change on your website. But the bigger opportunity is everything *behind* the website — the workflows, the follow-ups, the marketing engine.
 
