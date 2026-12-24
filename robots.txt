@@ -39,4 +39,4 @@ Allow: /
 User-agent: Bytespider
 Disallow: /
 
-Sitemap: https://missoula.business/sitemap.xml
+Sitemap: https://www.missoula.business/sitemap.xml

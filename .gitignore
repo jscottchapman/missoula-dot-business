@@ -6,3 +6,6 @@ node_modules/
 # Review screenshots (not site assets)
 site-*.png
 *.txt.bak
+
+# Local browser previews
+.impeccable/review/

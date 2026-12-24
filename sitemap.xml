@@ -1,15 +1,12 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url>
-    <loc>https://missoula.business/</loc>
-    <lastmod>2026-12-22</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>1.0</priority>
-  </url>
-  <url>
-    <loc>https://missoula.business/llms.txt</loc>
-    <lastmod>2026-12-22</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.5</priority>
-  </url>
+  <url><loc>https://www.missoula.business/</loc></url>
+  <url><loc>https://www.missoula.business/services/ai-receptionist</loc></url>
+  <url><loc>https://www.missoula.business/services/lead-follow-up</loc></url>
+  <url><loc>https://www.missoula.business/services/web-design-local-seo</loc></url>
+  <url><loc>https://www.missoula.business/services/marketing-automation</loc></url>
+  <url><loc>https://www.missoula.business/services/software-crm</loc></url>
+  <url><loc>https://www.missoula.business/services/competitor-monitoring</loc></url>
+  <url><loc>https://www.missoula.business/work/techfix</loc></url>
+  <url><loc>https://www.missoula.business/work/hospitality</loc></url>
 </urlset>

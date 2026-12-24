@@ -1,82 +1,65 @@
 # Missoula.business
 
-> AI-powered automation and custom software for small businesses in Missoula, Montana. We build AI workflows that save local businesses 10-20 hours per week.
+> Missoula.business is a veteran-led project of Ravenview Services. J Scott Chapman works directly with clients and builds AI automations and custom software for small businesses in Missoula, Montana.
 
-## About
+## Services and local examples
 
-Missoula.business is operated by J Scott Chapman, founder of Ravenview Services, a Missoula-based technology consulting firm with over ten years of experience. The mission is simple: help machines do machine work so humans can do human work.
+- [AI receptionist & appointment booking](https://www.missoula.business/services/ai-receptionist) — Answer questions by text after hours, collect contact details and book open appointments on your calendar.
+- [Automated lead & estimate follow-up](https://www.missoula.business/services/lead-follow-up) — Follow up on open estimates, stop reminders when customers reply and pass accepted jobs to scheduling and invoicing.
+- [Missoula web design & local SEO](https://www.missoula.business/services/web-design-local-seo) — Give customers a fast mobile site, clear service pages and a simple way to request a quote from local search.
+- [Automated social media & email marketing](https://www.missoula.business/services/marketing-automation) — Turn one update into social posts and a customer email. Check the drafts, then schedule what you approve.
+- [Custom business software & CRM integration](https://www.missoula.business/services/software-crm) — Connect your customer records, payments and schedules, or build a custom dashboard or booking system.
+- [Automated competitor monitoring](https://www.missoula.business/services/competitor-monitoring) — Get one weekly email with changes to public prices, promotions and customer reviews, linked to the sources.
+- [Examples by industry](https://www.missoula.business/#problems) include following up on contractors’ estimates, confirming restaurant reservations, routing client intake, tracking retail inventory, sending appointment reminders and coordinating outdoor guides.
 
-We help local businesses leverage artificial intelligence and automation to eliminate busy work, replace manual processes, and gain a competitive edge — so they can focus on what their business actually does.
+## Project pricing in USD
 
-## Services
+- Quick Wins ($500–$2,000) covers a single automation.
+- Growth Engine ($2,000–$5,000) connects workflows and includes 30 days of tuning.
+- Custom Platform ($5,000+) covers custom software, system integrations, payments and reporting.
+- [Project prices and examples](https://www.missoula.business/#pricing)
+- [How a project starts](https://www.missoula.business/#how) with a free 15-minute call, a workflow review and testing with the team.
 
-- Marketing Automation: AI-powered content calendars, social media posts, email campaigns, and ad copy — all in your brand voice. Clients go from 5+ hours/week on marketing to 30 minutes.
-- AI Customer Agents: Custom AI agents that handle inquiries, qualify leads, book appointments, and follow up — 24/7, no hiring required.
-- Competitor Intelligence: Automated tracking of competitor pricing, ads, reviews, and market moves. Weekly reports delivered to your inbox.
-- Operations Automation: Scheduling, invoicing, data entry, document processing, inventory — automate the repetitive tasks that eat your day.
-- Website & SEO: Fast, professional websites optimized for search engines, AI assistants, and local customers.
-- Custom Software Development: Building tailored applications when off-the-shelf solutions fall short — from dashboards to full platforms.
+## Project results
 
-## Free SEO Audit
-
-Enter your website URL at missoula.business and get an instant AI-powered SEO, GEO (Generative Engine Optimization), and AEO (Answer Engine Optimization) audit emailed to you. We analyze your meta tags, structured data, content, local SEO, social readiness, AI/LLM readiness, mobile performance, and E-E-A-T signals.
-
-## Industries Served
-
-- Restaurants & Hospitality: Automated review responses, reservation follow-ups, social media content, customer loyalty
-- Contractors & Trades: Automated estimate follow-ups, job scheduling, invoice generation, review requests
-- Professional Services: Client intake automation, document processing, appointment scheduling, reporting
-- Retail & E-Commerce: Inventory alerts, product descriptions, email marketing, social showcases
-- Healthcare & Wellness: Patient intake, appointment reminders, follow-up care, HIPAA-conscious workflows
-- Outdoor & Recreation: Booking automation, weather-triggered marketing, guide scheduling
-
-## Pricing
-
-- Quick Wins ($500-$2,000): Single automations — social media posting, email follow-ups, booking automation, chatbot setup
-- Growth Engine ($2,000-$5,000): Connected workflows — full marketing pipeline, custom AI agent, competitor dashboard, CRM integration, website + SEO
-- Custom Platform ($5,000+): Full-stack software — AI agent orchestration, multi-system integration, payment processing, real-time dashboards
-
-## Case Study: Automated SMS Platform
-
-An automotive training company was struggling with student engagement between assessments. We built a system that identified each student's weakest subject, selected relevant training material and sent them a personalized study link every morning. The entire process ran automatically.
-
-Over three months, 74% of students who received personalized texts had at least one session on the learning platform, compared with 34% of students in the control group. The SMS delivery rate was 98%. The system went from concept to launch in two weeks.
-
-> "Scott has a rare ability to bridge the gap between an idea and the final product. His contributions were instrumental to the success of our program." — Lowell Greene, TechFix / ATG
-
-## Case Study: AI Agent Orchestration Platform
-
-Built an agentic AI platform for hospitality where a single user input triggers a chain of AI-orchestrated actions: restaurant search, budget framing, note composition, Stripe virtual card issuance, and real-time restaurant notification. 5 integrated APIs, under 30 seconds end-to-end, zero manual steps, built in 8 days.
-
-## Approach
-
-1. Free call (15 min) — Tell us what's eating your time
-2. Workflow audit — We map processes and show where tech saves hours, with projected ROI
-3. Build & deploy — Working results within the first week
-4. Measure & optimize — Track time saved, leads captured, revenue gained
+- [Personalized study links for TechFix](https://www.missoula.business/work/techfix) — Over three months, 74% of students who received personalized texts used the learning platform at least once, compared with 34% in the control group.
+- [One request, five hospitality services](https://www.missoula.business/work/hospitality) — A hospitality platform connected five APIs to find a restaurant, calculate a budget, write a note, issue a Stripe virtual card and notify staff in under 30 seconds.
 
 ## Contact
 
-- Phone: (406) 200-8107
-- Email: scott@ravenviewservices.com
-- Location: Missoula, Montana
-- Website: https://missoula.business
-- LinkedIn: https://www.linkedin.com/in/rvnvw/
-- Parent company: https://ravenviewservices.com
+- [J Scott Chapman](https://www.missoula.business/#about) has over a decade of software development experience and four AWS machine learning and AI certifications.
+- [Book a free 15-minute call](https://timetuna.com/j-scott-chapman-2026)
+- [Missoula.business](https://www.missoula.business/) in Missoula, Montana
+- [(406) 200-8107](tel:+14062008107)
+- [scott@ravenviewservices.com](mailto:scott@ravenviewservices.com)
+- [LinkedIn](https://www.linkedin.com/in/rvnvw/)
+- [Ravenview Services](https://ravenviewservices.com/)
 
 ## FAQ
 
 Q: How can AI help my small business in Missoula?
-A: AI can automate repetitive tasks like scheduling, invoicing, follow-ups, and social media posting — saving 10-20 hours per week. It can also draft marketing content, respond to customer inquiries 24/7, analyze competitors, and generate leads.
+A: AI can draft replies to customer questions, prepare marketing emails and sort new leads. Automation can then book appointments, send reminders and update your customer records.
 
-Q: What does it cost?
-A: Quick automations start at $500-2,000. Full workflow builds run $2,000-5,000. Custom platforms are $5,000+. Every engagement starts with a free conversation. ROI within the first month.
+Q: Who will I work with in Missoula?
+A: You’ll work directly with J Scott Chapman, a veteran and software developer based in Missoula, Montana. I take the first call, build your system and test it with your staff.
 
-Q: Do I need to understand AI?
-A: No. We start by understanding your business, not explaining technology. You tell us what's costing you time; we handle everything else.
+Q: What kinds of businesses do you work with?
+A: I work with Missoula-area businesses, including restaurants, contractors, professional services, retailers, healthcare practices and outdoor recreation companies.
+
+Q: How much does business automation cost?
+A: A single automation costs $500–$2,000. Connected workflows cost $2,000–$5,000. Custom platforms start at $5,000. The initial 15-minute call is free.
 
 Q: How long does a project take?
-A: Simple automations ship in 3-5 days. Larger builds take 2-6 weeks. Working results within the first week.
+A: Simple automations typically take 3–5 days. Larger projects usually take 2–6 weeks, with a working version in the first week for most clients.
 
-Q: Can you automate my social media and marketing?
-A: Yes. We set up AI-powered content pipelines that draft social posts, schedule them across platforms, write email campaigns, and track performance. Most clients go from 5+ hours/week to under 30 minutes.
+Q: Do I need to understand AI to get started?
+A: No. Bring an example of a task that takes too much time. I’ll explain the options, build the workflow and test it with your team.
+
+Q: How is this different from hiring an IT company?
+A: An IT company typically maintains your existing systems. I build new workflows that connect them, such as sending a follow-up email when a customer requests an estimate.
+
+Q: Can you automate social media and marketing?
+A: Yes. I can set up a system that drafts posts and emails in your voice, sends them to you for review, schedules approved content and tracks performance.
+
+Q: What if AI isn’t the right fit?
+A: I’ll tell you on the call. Sometimes a scheduling rule, an email template or a change to your process can solve the problem.

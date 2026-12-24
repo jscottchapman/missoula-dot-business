@@ -1,28 +1,43 @@
-name: Ping IndexNow
+name: Check search pages and notify IndexNow
 
 on:
+  pull_request:
   push:
     branches: [main]
+    paths:
+      - 'index.html'
+      - 'services/**'
+      - 'work/**'
+      - 'sitemap.xml'
+      - 'robots.txt'
+      - 'llms.txt'
+      - 'vercel.json'
+      - 'scripts/**'
+      - 'ping-indexnow.sh'
+      - '.github/workflows/indexnow.yml'
+
+permissions:
+  contents: read
+
+concurrency:
+  group: indexnow-${{ github.ref }}
+  cancel-in-progress: true
 
 jobs:
-  ping:
+  check:
     runs-on: ubuntu-latest
     steps:
-      - name: Wait for Vercel deploy
-        run: sleep 60
-
-      - name: Ping IndexNow
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - run: npm test
+      - run: ./ping-indexnow.sh --dry-run
+      - name: Notify IndexNow after the updated pages are live
+        if: github.event_name == 'push'
         run: |
-          curl -s -X POST "https://api.indexnow.org/indexnow" \
-            -H "Content-Type: application/json" \
-            -d '{
-              "host": "missoula.business",
-              "key": "21d004a6608b77811b0c8ad48fb92aa6",
-              "keyLocation": "https://missoula.business/21d004a6608b77811b0c8ad48fb92aa6.txt",
-              "urlList": [
-                "https://missoula.business/",
-                "https://missoula.business/llms.txt"
-              ]
-            }'
-          echo ""
-          echo "IndexNow ping sent"
+          for attempt in {1..10}; do
+            sleep 30
+            if ./ping-indexnow.sh; then exit 0; fi
+          done
+          exit 1

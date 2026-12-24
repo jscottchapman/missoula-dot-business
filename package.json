@@ -1,6 +1,12 @@
 {
   "name": "missoula-dot-business",
   "private": true,
+  "scripts": {
+    "test": "npm run check:search && node --test tests/*.test.mjs",
+    "preview": "node scripts/preview.mjs",
+    "check:search": "node scripts/sync-search.mjs --check",
+    "sync:search": "node scripts/sync-search.mjs"
+  },
   "dependencies": {
     "@anthropic-ai/sdk": "^0.79.0",
     "@sentry/node": "^10.43.0",

@@ -1,0 +1,13 @@
+.impeccable/
+.playwright-mcp/
+PRODUCT.md
+DESIGN.md
+assets/images/*.json
+tests/
+site-*.png
+scripts/
+strategy/
+.claude/
+.github/
+*.md
+ping-indexnow.sh
