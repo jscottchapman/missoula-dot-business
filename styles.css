@@ -188,6 +188,32 @@ footer .wrap, address { display: flex; justify-content: space-between; gap: 2rem
 footer p { flex-basis: 100%; max-width: none; font-size: .9rem }
 address a { text-decoration: none }
 
+/* Meta measurement is optional. Keep both choices equally visible. */
+.ad-choice:not([hidden]) {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem 2rem;
+  align-items: center;
+  justify-content: space-between;
+  padding: 1.3rem max(var(--gutter), (100% - 76rem) / 2);
+  background: var(--slate);
+  border-block: 1px solid var(--line);
+}
+.ad-choice p { max-width: 73ch; margin-top: .25rem; font-size: .93rem }
+.ad-options { display: flex; gap: .75rem }
+.ad-options button {
+  min-width: 6rem;
+  min-height: 2.8rem;
+  padding: .65rem 1rem;
+  border: 1px solid #ffffff70;
+  border-radius: 4px;
+  font-weight: 650;
+}
+.ad-options button:hover { color: var(--sky); border-color: currentColor }
+footer .ad-choice { margin-bottom: 2rem }
+#ad-settings { padding: .65rem 0; margin-left: .75rem; text-decoration: underline; text-underline-offset: .24em }
+#ad-settings:hover { color: var(--sky) }
+
 @media (max-width: 64rem) {
   :root { --gutter: 5vw }
   .mast-inner { min-height: 4.75rem; flex-wrap: wrap }

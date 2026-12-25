@@ -189,22 +189,7 @@
   }
   </script>
 
-  <!-- Meta Pixel — uncomment and replace META_PIXEL_ID when you have your actual pixel ID -->
-  <!-- Get your Pixel ID: business.facebook.com → All Tools → Events Manager → Connect Data Sources → Web → Meta Pixel -->
-  <!--
-  <script>
-  !function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?
-  n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;
-  n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;
-  t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,
-  document,'script','https://connect.facebook.net/en_US/fbevents.js');
-  fbq('init', 'META_PIXEL_ID');
-  fbq('track', 'PageView');
-  </script>
-  <noscript><img height="1" width="1" style="display:none" alt="" src="https://www.facebook.com/tr?id=META_PIXEL_ID&ev=PageView&noscript=1"/></noscript>
-  -->
-
-  <script defer src="site.js"></script>
+  <script defer src="site.js" data-meta-pixel="1709275210859173"></script>
 
   <!-- Sentry Browser SDK -->
   <script defer src="https://browser.sentry-cdn.com/9.17.0/bundle.min.js" crossorigin="anonymous"></script>
@@ -512,6 +497,16 @@
   </main>
 
   <footer>
+    <aside class="ad-choice" id="ad-choice" aria-labelledby="ad-title" hidden>
+      <div>
+        <strong id="ad-title">Allow Meta advertising cookies?</strong>
+        <p>We share page views and booking confirmations with Meta to measure ads. <a href="https://www.facebook.com/privacy/policy/" target="_blank" rel="noopener noreferrer">Meta privacy policy</a></p>
+      </div>
+      <div class="ad-options">
+        <button type="button" id="decline-meta">Decline</button>
+        <button type="button" id="allow-meta">Allow</button>
+      </div>
+    </aside>
     <div class="wrap">
       <a class="brand" href="#top" aria-label="Missoula.business, back to top">
         <img src="assets/mark.svg" width="46" height="31" alt="">
@@ -522,7 +517,7 @@
         <a href="mailto:scott@ravenviewservices.com">scott@ravenviewservices.com</a>
         <a href="https://www.linkedin.com/in/rvnvw/" target="_blank" rel="noopener">LinkedIn</a>
       </address>
-      <p>© 2026 Missoula.business · Veteran-led in Missoula, Montana · A <a href="https://ravenviewservices.com">Ravenview Services</a> project</p>
+      <p>© 2026 Missoula.business · Veteran-led in Missoula, Montana · A <a href="https://ravenviewservices.com">Ravenview Services</a> project <button type="button" id="ad-settings" aria-controls="ad-choice" aria-expanded="false" hidden>Ad cookie settings</button></p>
     </div>
   </footer>
 </body>

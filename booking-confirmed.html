@@ -8,7 +8,7 @@
   <title>Thanks for booking a call | Missoula.business</title>
   <link rel="icon" type="image/svg+xml" href="/assets/mark.svg">
   <link rel="stylesheet" href="/styles.css">
-  <script defer src="/site.js"></script>
+  <script defer src="/site.js" data-meta-pixel="1709275210859173"></script>
 
   <!-- Sentry Browser SDK -->
   <script defer src="https://browser.sentry-cdn.com/9.17.0/bundle.min.js" crossorigin="anonymous"></script>
@@ -74,6 +74,16 @@
     </div>
   </main>
   <footer>
+    <aside class="ad-choice" id="ad-choice" aria-labelledby="ad-title" hidden>
+      <div>
+        <strong id="ad-title">Allow Meta advertising cookies?</strong>
+        <p>We share page views and booking confirmations with Meta to measure ads. <a href="https://www.facebook.com/privacy/policy/" target="_blank" rel="noopener noreferrer">Meta privacy policy</a></p>
+      </div>
+      <div class="ad-options">
+        <button type="button" id="decline-meta">Decline</button>
+        <button type="button" id="allow-meta">Allow</button>
+      </div>
+    </aside>
     <div class="wrap">
       <a class="brand" href="#top" aria-label="Missoula.business, back to top">
         <img src="/assets/mark.svg" width="46" height="31" alt="">
@@ -84,7 +94,7 @@
         <a href="mailto:scott@ravenviewservices.com">scott@ravenviewservices.com</a>
         <a href="https://www.linkedin.com/in/rvnvw/" target="_blank" rel="noopener">LinkedIn</a>
       </address>
-      <p>© 2026 Missoula.business · Veteran-led in Missoula, Montana · A <a href="https://ravenviewservices.com">Ravenview Services</a> project</p>
+      <p>© 2026 Missoula.business · Veteran-led in Missoula, Montana · A <a href="https://ravenviewservices.com">Ravenview Services</a> project <button type="button" id="ad-settings" aria-controls="ad-choice" aria-expanded="false" hidden>Ad cookie settings</button></p>
     </div>
   </footer>
 </body>
